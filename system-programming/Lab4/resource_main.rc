@@ -1,0 +1,13 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDR_MENU1 MENU
+BEGIN
+    POPUP "График"
+    BEGIN
+        MENUITEM "Задать пределы Xmin, Xmax...", ID_INPUT
+        MENUITEM SEPARATOR
+        MENUITEM "Выход", ID_EXIT
+    END
+END

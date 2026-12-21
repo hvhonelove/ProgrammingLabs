@@ -1,0 +1,10 @@
+*.exe
+*.dll
+*.res
+*.obj
+__pycache__/
+*.py[cod]
+results.json
+.env
+.env.*
+.DS_Store

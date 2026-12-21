@@ -1,0 +1,13 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDR_MENU_SERVER MENU
+BEGIN
+    POPUP "Сервер"
+    BEGIN
+        MENUITEM "Получить BMP из буфера обмена", ID_SRV_PASTE_BMP
+        MENUITEM SEPARATOR
+        MENUITEM "Выход", ID_EXIT
+    END
+END

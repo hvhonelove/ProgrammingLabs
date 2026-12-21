@@ -1,0 +1,26 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDB_BITMAP1 BITMAP "sample.bmp"
+
+IDR_MENU_CLIENT MENU
+BEGIN
+    POPUP "Сервер"
+    BEGIN
+        MENUITEM "Запустить сервер...", ID_SERVER_LOAD
+        MENUITEM "Завершить сервер", ID_SERVER_UNLOAD
+        MENUITEM SEPARATOR
+        MENUITEM "Выход", ID_EXIT
+    END
+    POPUP "Матрица (IPC)"
+    BEGIN
+        MENUITEM "Сформировать матрицу 8x8 (-9..9)", ID_CREATE_MATRIX
+        MENUITEM "Отправить (WM_COPYDATA) и получить (Анонимный канал)", ID_EXCHANGE_IPC
+    END
+    POPUP "Буфер обмена"
+    BEGIN
+        MENUITEM "Отобразить BMP", ID_SHOW_BMP
+        MENUITEM "Передать BMP (отложенная передача)", ID_COPY_DELAYED
+    END
+END
