@@ -8,7 +8,11 @@
 | `simulation` | Дискретно-событийная модель очередей и ресурсов для ЛР5–7 | `python3 vw_arena_sim.py` |
 | `compiler-design` | Таблица операций и генерация промежуточного кода | `python3 app.py` |
 | `design-patterns` | Пример паттерна Composite на каталоге автомобилей | `python3 lab6_composite.py` |
+| `cad-and-blender` | AutoLISP и Blender: детали, лофтинг и анимация | [Инструкции по работам](cad-and-blender) |
+| `design-patterns/volkswagen-proxy` | Паттерн Proxy на примере каталога автомобилей, C# | `dotnet run` с .NET 8 |
 | `toy-ciphers` | Учебные реализации шифра Цезаря и сети Фейстеля | `python3 main.py --help` |
+
+![Модель детали из лабораторной работы 3 в AutoCAD](docs/autocad-detail.png)
 
 В каждой строке команду нужно выполнять из соответствующей папки. Учебные шифры не предназначены для защиты реальных данных.
 
